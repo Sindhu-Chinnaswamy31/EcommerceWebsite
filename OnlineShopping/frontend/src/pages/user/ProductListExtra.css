@@ -1,0 +1,4 @@
+/* Additional styles for product list sidebar scrollbar */
+.filter-sidebar::-webkit-scrollbar { width: 4px; }
+.filter-sidebar::-webkit-scrollbar-track { background: transparent; }
+.filter-sidebar::-webkit-scrollbar-thumb { background: var(--light-gray); border-radius: 2px; }
